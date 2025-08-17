@@ -1,4 +1,4 @@
-const backendUrl = 'https://backend-88jt.onrender.com'; // your backend URL
+const backendUrl = 'https://test-llm-backend.onrender.com'; // your backend URL
 
 document.getElementById('askBtn').addEventListener('click', async () => {
   const question = document.getElementById('questionInput').value.trim();
